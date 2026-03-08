@@ -1,0 +1,10 @@
+{
+  "name": "@artale/pi-migrate",
+  "version": "1.0.0",
+  "description": "Code migration and codemods. Detect outdated patterns, check dependencies, generate migration plans.",
+  "keywords": ["pi-package", "pi-extension", "migration", "codemod", "upgrade"],
+  "license": "MIT",
+  "author": "artale",
+  "repository": { "type": "git", "url": "https://github.com/arosstale/pi-migrate.git" },
+  "extensions": ["extensions/pi-migrate.ts"]
+}
