@@ -5,6 +5,6 @@
   "keywords": ["pi-package", "pi-extension", "migration", "codemod", "upgrade"],
   "license": "MIT",
   "author": "artale",
-  "repository": { "type": "git", "url": "https://github.com/arosstale/pi-migrate.git" },
+  "repository": { "type": "git", "url": "https://github.com/artale93/pi-migrate.git" },
   "extensions": ["extensions/pi-migrate.ts"]
 }
