@@ -2,9 +2,48 @@
   "name": "@artale/pi-migrate",
   "version": "1.0.0",
   "description": "Code migration and codemods. Detect outdated patterns, check dependencies, generate migration plans.",
-  "keywords": ["pi-package", "pi-extension", "migration", "codemod", "upgrade"],
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "migration",
+    "codemod",
+    "upgrade"
+  ],
   "license": "MIT",
   "author": "artale",
-  "repository": { "type": "git", "url": "https://github.com/artale93/pi-migrate.git" },
-  "extensions": ["extensions/pi-migrate.ts"]
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/artale93/gh-repo.git",
+    "directory": "packages/pi-migrate"
+  },
+  "extensions": [
+    "extensions/pi-migrate.ts"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/pi-migrate.ts"
+    ]
+  },
+  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-migrate",
+  "bugs": {
+    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.0.0"
+  },
+  "files": [
+    "README.md",
+    "extensions/**/*",
+    "src/**/*",
+    "policy/**/*"
+  ],
+  "scripts": {
+    "test": "pi -ne --no-tools -e \"extensions/pi-migrate.ts\" -p \"reply with one word: loaded\""
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0"
+  }
 }

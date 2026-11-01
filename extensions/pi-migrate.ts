@@ -6,7 +6,7 @@
  * /migrate deps <dir>       → check for outdated dependencies
  * /migrate plan <dir>       → generate migration plan
  */
-import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
+import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 import { Type } from "@sinclair/typebox";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join, extname, relative } from "node:path";
@@ -158,13 +158,13 @@ export default function (pi: ExtensionAPI) {
     name: "migrate_scan",
     description: "Scan for outdated code patterns: CommonJS require, var, callbacks, deprecated libraries (moment, enzyme, tslint).",
     parameters: Type.Object({ path: Type.String({ description: "Project directory" }) }),
-    execute: async (p) => JSON.stringify(scanPatterns(p.path), null, 2),
+    execute: async (_toolCallId, p) => JSON.stringify(scanPatterns(p.path), null, 2),
   });
 
   pi.registerTool({
     name: "migrate_deps",
     description: "Check for outdated npm dependencies. Returns current vs latest versions.",
     parameters: Type.Object({ path: Type.String({ description: "Project directory" }) }),
-    execute: async (p) => JSON.stringify(checkOutdatedDeps(p.path), null, 2),
+    execute: async (_toolCallId, p) => JSON.stringify(checkOutdatedDeps(p.path), null, 2),
   });
 }
