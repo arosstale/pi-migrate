@@ -1,6 +1,6 @@
 {
   "name": "@artale/pi-migrate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Code migration and codemods. Detect outdated patterns, check dependencies, generate migration plans.",
   "keywords": [
     "pi-package",
@@ -13,8 +13,7 @@
   "author": "artale",
   "repository": {
     "type": "git",
-    "url": "git+https://gitlab.com/artale93/gh-repo.git",
-    "directory": "packages/pi-migrate"
+    "url": "git+https://github.com/arosstale/pi-migrate.git"
   },
   "extensions": [
     "extensions/pi-migrate.ts"
@@ -24,9 +23,9 @@
       "./extensions/pi-migrate.ts"
     ]
   },
-  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-migrate",
+  "homepage": "https://github.com/arosstale/pi-migrate#readme",
   "bugs": {
-    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+    "url": "https://github.com/arosstale/pi-migrate/issues"
   },
   "publishConfig": {
     "access": "public"
